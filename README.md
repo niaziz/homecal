@@ -4,7 +4,7 @@ An offline calendar for your iPhone and your computer's browser. The two sync di
 
 ## Computer
 
-Needs [Node.js](https://nodejs.org) 22 or newer.
+Needs [Node.js](https://nodejs.org) 24 or newer.
 
 ```bash
 npm install
